@@ -64,6 +64,7 @@ const TAG_LABELS: Record<string, string> = {
   envelhecimento: "Envelhecimento",
   esquecimento: "Esquecimento",
   "estimulacao-cognitiva": "Estimulação cognitiva",
+  evidencias: "Evidências",
   familia: "Família",
   foco: "Foco",
   "funcoes-executivas": "Funções executivas",
@@ -75,9 +76,12 @@ const TAG_LABELS: Record<string, string> = {
   "pais-idosos": "Pais idosos",
   planejamento: "Planejamento",
   presente: "Presente",
+  "reabilitacao-cognitiva": "Reabilitação cognitiva",
   recife: "Recife",
   rotina: "Rotina",
+  sono: "Sono",
   suplementos: "Suplementos",
+  "treino-cognitivo": "Treino cognitivo",
   vitaminas: "Vitaminas",
 };
 
